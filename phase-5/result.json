@@ -1,0 +1,626 @@
+{
+  "start": "2026-11-02T09:00",
+  "finish": "2027-01-20T17:00",
+  "project_clock_hours": 464.0,
+  "workdays_touched": 58,
+  "team_effort_hours": 504.9,
+  "qa_effort_hours": 48.0,
+  "best_priority_rule": "random:22/core-first",
+  "random_seed": 42,
+  "candidate_count": 1024,
+  "heuristics_minutes": {
+    "SLK": 27840,
+    "SLK/core-first": 27840,
+    "FREE": 27840,
+    "FREE/core-first": 27840,
+    "LST": 27840,
+    "LST/core-first": 27840,
+    "LFT": 27840,
+    "LFT/core-first": 27840,
+    "LSTLFT": 27840,
+    "LSTLFT/core-first": 27840,
+    "GRPW": 27840,
+    "GRPW/core-first": 27840,
+    "LPT": 27840,
+    "LPT/core-first": 27840,
+    "MIS": 27840,
+    "MIS/core-first": 27840,
+    "GRD": 27840,
+    "GRD/core-first": 27840,
+    "GRWC": 27840,
+    "GRWC/core-first": 27840,
+    "GCRWC": 27840,
+    "GCRWC/core-first": 27840,
+    "ROT": 28320,
+    "ROT/core-first": 28320
+  },
+  "random_best_minutes": 27840,
+  "tasks": [
+    {
+      "id": "UX",
+      "effort_h": 3.0,
+      "start": "2026-11-02T09:00",
+      "finish": "2026-11-02T12:00",
+      "predecessors": [],
+      "resources": {
+        "analyst_pm": 1
+      },
+      "start_project_minute": 0,
+      "finish_project_minute": 180
+    },
+    {
+      "id": "MANAGEMENT",
+      "effort_h": 45.9,
+      "start": "2026-11-02T12:00",
+      "finish": "2027-01-20T09:47",
+      "predecessors": [],
+      "resources": {
+        "analyst_pm": 1
+      },
+      "start_project_minute": 180,
+      "finish_project_minute": 27407,
+      "allocations": [
+        {
+          "start": "2026-11-02T12:00",
+          "finish": "2026-11-02T12:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-11-03T09:00",
+          "finish": "2026-11-03T09:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-11-04T09:00",
+          "finish": "2026-11-04T09:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-11-05T09:00",
+          "finish": "2026-11-05T09:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-11-06T09:00",
+          "finish": "2026-11-06T09:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-11-09T09:00",
+          "finish": "2026-11-09T09:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-11-10T09:00",
+          "finish": "2026-11-10T09:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-11-11T09:00",
+          "finish": "2026-11-11T09:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-11-12T09:00",
+          "finish": "2026-11-12T09:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-11-13T09:00",
+          "finish": "2026-11-13T09:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-11-16T09:00",
+          "finish": "2026-11-16T09:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-11-17T09:00",
+          "finish": "2026-11-17T09:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-11-18T09:00",
+          "finish": "2026-11-18T09:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-11-19T09:00",
+          "finish": "2026-11-19T09:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-11-20T09:00",
+          "finish": "2026-11-20T09:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-11-23T09:00",
+          "finish": "2026-11-23T09:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-11-24T09:00",
+          "finish": "2026-11-24T09:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-11-25T09:00",
+          "finish": "2026-11-25T09:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-11-26T09:00",
+          "finish": "2026-11-26T09:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-11-27T09:00",
+          "finish": "2026-11-27T09:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-11-30T09:00",
+          "finish": "2026-11-30T09:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-12-01T09:00",
+          "finish": "2026-12-01T09:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-12-02T09:00",
+          "finish": "2026-12-02T09:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-12-03T09:00",
+          "finish": "2026-12-03T09:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-12-04T09:00",
+          "finish": "2026-12-04T09:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-12-07T09:00",
+          "finish": "2026-12-07T09:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-12-08T09:00",
+          "finish": "2026-12-08T09:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-12-09T09:00",
+          "finish": "2026-12-09T09:48",
+          "minutes": 48
+        },
+        {
+          "start": "2026-12-10T09:00",
+          "finish": "2026-12-10T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2026-12-11T09:00",
+          "finish": "2026-12-11T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2026-12-14T09:00",
+          "finish": "2026-12-14T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2026-12-15T09:00",
+          "finish": "2026-12-15T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2026-12-16T09:00",
+          "finish": "2026-12-16T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2026-12-17T09:00",
+          "finish": "2026-12-17T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2026-12-18T09:00",
+          "finish": "2026-12-18T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2026-12-21T09:00",
+          "finish": "2026-12-21T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2026-12-22T09:00",
+          "finish": "2026-12-22T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2026-12-23T09:00",
+          "finish": "2026-12-23T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2026-12-24T09:00",
+          "finish": "2026-12-24T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2026-12-25T09:00",
+          "finish": "2026-12-25T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2026-12-28T09:00",
+          "finish": "2026-12-28T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2026-12-29T09:00",
+          "finish": "2026-12-29T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2026-12-30T09:00",
+          "finish": "2026-12-30T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2026-12-31T09:00",
+          "finish": "2026-12-31T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2027-01-01T09:00",
+          "finish": "2027-01-01T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2027-01-04T09:00",
+          "finish": "2027-01-04T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2027-01-05T09:00",
+          "finish": "2027-01-05T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2027-01-06T09:00",
+          "finish": "2027-01-06T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2027-01-07T09:00",
+          "finish": "2027-01-07T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2027-01-08T09:00",
+          "finish": "2027-01-08T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2027-01-11T09:00",
+          "finish": "2027-01-11T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2027-01-12T09:00",
+          "finish": "2027-01-12T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2027-01-13T09:00",
+          "finish": "2027-01-13T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2027-01-14T09:00",
+          "finish": "2027-01-14T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2027-01-15T09:00",
+          "finish": "2027-01-15T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2027-01-18T09:00",
+          "finish": "2027-01-18T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2027-01-19T09:00",
+          "finish": "2027-01-19T09:47",
+          "minutes": 47
+        },
+        {
+          "start": "2027-01-20T09:00",
+          "finish": "2027-01-20T09:47",
+          "minutes": 47
+        }
+      ]
+    },
+    {
+      "id": "UC10",
+      "effort_h": 24.0,
+      "start": "2026-11-02T12:00",
+      "finish": "2026-11-05T12:00",
+      "predecessors": [
+        "UX"
+      ],
+      "resources": {
+        "frontend": 1
+      },
+      "start_project_minute": 180,
+      "finish_project_minute": 1620
+    },
+    {
+      "id": "UC6",
+      "effort_h": 24.0,
+      "start": "2026-11-05T12:00",
+      "finish": "2026-11-10T12:00",
+      "predecessors": [
+        "UC10"
+      ],
+      "resources": {
+        "backend": 1
+      },
+      "start_project_minute": 1620,
+      "finish_project_minute": 3060
+    },
+    {
+      "id": "UC9",
+      "effort_h": 16.0,
+      "start": "2026-11-05T12:00",
+      "finish": "2026-11-09T12:00",
+      "predecessors": [
+        "UX"
+      ],
+      "resources": {
+        "frontend": 1
+      },
+      "start_project_minute": 1620,
+      "finish_project_minute": 2580
+    },
+    {
+      "id": "UC2",
+      "effort_h": 16.0,
+      "start": "2026-11-09T12:00",
+      "finish": "2026-11-11T12:00",
+      "predecessors": [
+        "UC9",
+        "UC10"
+      ],
+      "resources": {
+        "frontend": 1
+      },
+      "start_project_minute": 2580,
+      "finish_project_minute": 3540
+    },
+    {
+      "id": "UC1",
+      "effort_h": 24.0,
+      "start": "2026-11-11T12:00",
+      "finish": "2026-11-16T12:00",
+      "predecessors": [
+        "UX"
+      ],
+      "resources": {
+        "frontend": 1
+      },
+      "start_project_minute": 3540,
+      "finish_project_minute": 4980
+    },
+    {
+      "id": "UC3",
+      "effort_h": 64.0,
+      "start": "2026-11-16T12:00",
+      "finish": "2026-11-26T12:00",
+      "predecessors": [
+        "UC1",
+        "UC2",
+        "UC6"
+      ],
+      "resources": {
+        "backend": 1
+      },
+      "start_project_minute": 4980,
+      "finish_project_minute": 8820
+    },
+    {
+      "id": "UC7",
+      "effort_h": 24.0,
+      "start": "2026-11-26T12:00",
+      "finish": "2026-12-01T12:00",
+      "predecessors": [
+        "UC3"
+      ],
+      "resources": {
+        "backend": 1
+      },
+      "start_project_minute": 8820,
+      "finish_project_minute": 10260
+    },
+    {
+      "id": "UC8",
+      "effort_h": 16.0,
+      "start": "2026-12-01T12:00",
+      "finish": "2026-12-03T12:00",
+      "predecessors": [
+        "UC7"
+      ],
+      "resources": {
+        "backend": 1
+      },
+      "start_project_minute": 10260,
+      "finish_project_minute": 11220
+    },
+    {
+      "id": "UC12",
+      "effort_h": 24.0,
+      "start": "2026-12-03T12:00",
+      "finish": "2026-12-08T12:00",
+      "predecessors": [
+        "UC7"
+      ],
+      "resources": {
+        "backend": 1
+      },
+      "start_project_minute": 11220,
+      "finish_project_minute": 12660
+    },
+    {
+      "id": "UC5",
+      "effort_h": 16.0,
+      "start": "2026-12-03T12:00",
+      "finish": "2026-12-07T12:00",
+      "predecessors": [
+        "UC8"
+      ],
+      "resources": {
+        "frontend": 1
+      },
+      "start_project_minute": 11220,
+      "finish_project_minute": 12180
+    },
+    {
+      "id": "UC4",
+      "effort_h": 40.0,
+      "start": "2026-12-08T12:00",
+      "finish": "2026-12-15T12:00",
+      "predecessors": [
+        "UC3"
+      ],
+      "resources": {
+        "backend": 1
+      },
+      "start_project_minute": 12660,
+      "finish_project_minute": 15060
+    },
+    {
+      "id": "UC11",
+      "effort_h": 64.0,
+      "start": "2026-12-15T12:00",
+      "finish": "2026-12-25T12:00",
+      "predecessors": [
+        "UC3",
+        "UC4"
+      ],
+      "resources": {
+        "backend": 1
+      },
+      "start_project_minute": 15060,
+      "finish_project_minute": 18900
+    },
+    {
+      "id": "UC13",
+      "effort_h": 40.0,
+      "start": "2026-12-25T12:00",
+      "finish": "2027-01-01T12:00",
+      "predecessors": [
+        "UC8"
+      ],
+      "resources": {
+        "backend": 1
+      },
+      "start_project_minute": 18900,
+      "finish_project_minute": 21300
+    },
+    {
+      "id": "INTEGRATION",
+      "effort_h": 4.0,
+      "start": "2027-01-01T12:00",
+      "finish": "2027-01-01T16:00",
+      "predecessors": [
+        "UC1",
+        "UC2",
+        "UC3",
+        "UC4",
+        "UC5",
+        "UC6",
+        "UC7",
+        "UC8",
+        "UC9",
+        "UC10",
+        "UC11",
+        "UC12",
+        "UC13"
+      ],
+      "resources": {
+        "backend": 1
+      },
+      "start_project_minute": 21300,
+      "finish_project_minute": 21540
+    },
+    {
+      "id": "QA_LOAD",
+      "effort_h": 16.0,
+      "start": "2027-01-04T09:00",
+      "finish": "2027-01-07T13:00",
+      "predecessors": [
+        "INTEGRATION"
+      ],
+      "resources": {
+        "qa": 1
+      },
+      "start_project_minute": 21600,
+      "finish_project_minute": 23280
+    },
+    {
+      "id": "QA_PILOT_AB",
+      "effort_h": 16.0,
+      "start": "2027-01-08T09:00",
+      "finish": "2027-01-13T13:00",
+      "predecessors": [
+        "INTEGRATION"
+      ],
+      "resources": {
+        "qa": 1
+      },
+      "start_project_minute": 23520,
+      "finish_project_minute": 25200
+    },
+    {
+      "id": "QA_SCENARIO",
+      "effort_h": 16.0,
+      "start": "2027-01-14T09:00",
+      "finish": "2027-01-19T13:00",
+      "predecessors": [
+        "INTEGRATION"
+      ],
+      "resources": {
+        "qa": 1
+      },
+      "start_project_minute": 25440,
+      "finish_project_minute": 27120
+    },
+    {
+      "id": "DEPLOY",
+      "effort_h": 12.0,
+      "start": "2027-01-19T13:00",
+      "finish": "2027-01-20T17:00",
+      "predecessors": [
+        "QA_SCENARIO",
+        "QA_LOAD",
+        "QA_PILOT_AB"
+      ],
+      "resources": {
+        "backend": 1
+      },
+      "start_project_minute": 27120,
+      "finish_project_minute": 27840
+    }
+  ]
+}
