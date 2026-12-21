@@ -1,0 +1,50 @@
+{
+  "historical_weeks": 8,
+  "task_count": 6,
+  "empirical_weekly_completed_frequency": {
+    "0": 3,
+    "6": 1,
+    "8": 2,
+    "10": 1,
+    "11": 1
+  },
+  "empirical_weekly_hours_frequency": {
+    "6.0": 1,
+    "8.0": 6,
+    "12.0": 1
+  },
+  "runs": 20000,
+  "seed": 42,
+  "max_weeks": 520,
+  "by_completed_tasks": {
+    "p50_weeks": 1,
+    "p80_weeks": 2,
+    "p95_weeks": 4,
+    "completion_fraction": 1.0,
+    "finished_runs_by_week": {
+      "1": 12496,
+      "2": 4609,
+      "3": 1805,
+      "4": 693,
+      "5": 256,
+      "6": 88,
+      "7": 27,
+      "8": 13,
+      "9": 8,
+      "10": 2,
+      "11": 2,
+      "13": 1
+    }
+  },
+  "by_person_hours": {
+    "p50_weeks": 1,
+    "p80_weeks": 2,
+    "p95_weeks": 2,
+    "completion_fraction": 1.0,
+    "finished_runs_by_week": {
+      "1": 10252,
+      "2": 9748
+    }
+  },
+  "p80_hours_minus_count_weeks": 0
+}

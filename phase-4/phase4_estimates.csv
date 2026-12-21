@@ -1,0 +1,7 @@
+task_id,optimistic,most_likely,pessimistic
+list_project_tasks,1,2,4
+estimate_durations,1,2,3
+set_dependencies,0.5,1,1
+set_roles,0.5,1,1
+run_compare_validate,0.5,1,1.5
+turn_into_calendar,0.5,1,1.5
